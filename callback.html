@@ -1,0 +1,17 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+  <meta charset="utf-8">
+  <title>OAuth callback — firefly-bridge</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 600px; margin: 4em auto; padding: 1em; }
+    code { background: #f0f0f0; padding: 0.2em 0.4em; border-radius: 3px; word-break: break-all; }
+  </style>
+  </head>
+  <body>
+  <h1>OAuth callback received</h1>
+  <p>Return to your terminal and paste this page's full URL (the one in your address bar) at the script's <code>&gt;</code> prompt.</p>
+  <p id="url"></p>
+  <script>document.getElementById('url').innerHTML = '<code>' + window.location.href + '</code>';</script>
+  </body>
+  </html>
